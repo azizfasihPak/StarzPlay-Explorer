@@ -1,0 +1,81 @@
+# =====================
+# Android & Gradle
+# =====================
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+bin/
+gen/
+out/
+release/
+build/
+.gradle/
+
+gradle-wrapper.jar
+local.properties
+
+# =====================
+# Android Studio / IntelliJ
+# =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# =====================
+# Keystore / Signing
+# =====================
+*.jks
+*.keystore
+
+# =====================
+# Sensitive / API Keys
+# =====================
+local.properties
+secrets.properties
+api_keys.properties
+
+# =====================
+# Hilt / Kapt / KSP (Generated code)
+# =====================
+app/build/generated/
+data/build/generated/
+**/generated/
+kspCaches/
+kapt/
+
+# =====================
+# Kotlin
+# =====================
+*.kotlin_module
+
+# =====================
+# Proguard
+# =====================
+*.map
+*.pro.bak
+
+# =====================
+# ExoPlayer / Media cache
+# =====================
+**/cache/
+**/media_cache/
+
+# =====================
+# Glide Cache
+# =====================
+**/glide-cache/
+
+# =====================
+# OS specific
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini

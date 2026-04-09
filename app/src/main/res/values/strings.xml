@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">StarzPlay Explorer</string>
+    <string name="play_now">Play Now</string>
+    <string name="release_date">Release: %1$s</string>
+    <string name="no_internet_error">No Internet Connect. Please try again later</string>
+    <string name="overview">Overview</string>
+    <string name="dummy_date">2025-01-01</string>
+    <string name="movie_title">Movie Title</string>
+    <string name="search_movies_tv_people">Search movies, TV, people</string>
+    <string name="popular_movies">Popular Movies</string>
+</resources>
